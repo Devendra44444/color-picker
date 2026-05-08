@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Color Picker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="colorPickerContainer" class="color-picker-bgcontainer">
+        <h1 class="heading-edit">Color Picker</h1>
+        <div class="mt-3 mb-3">
+            <button class="button button-1" onclick="changetogreyandtextchange()">Grey</button>
+            <button class="button button-2" onclick="changetogreenandtextchange()">Green</button>
+            <button class="button button-3" onclick="changetoblueandtextchange()">Blue</button>
+            <button class="button button-4" onclick="changetopinkandtextchange()">Pink</button>
+        </div>
+        <p class="text-edit">Background Color : <span id="selectedColorHexCode"></span></p>
+        <p>Try clicking on one of the colors above to change the background color of this page!</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
